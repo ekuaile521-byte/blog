@@ -5,27 +5,35 @@
 		"username": "Eliauk"
 	},
 	"theme": {
-		"colorBrand": "#f472b6",
-		"colorPrimary": "#4a3344",
-		"colorSecondary": "#8a6f80",
-		"colorBrandSecondary": "#a78bfa",
-		"colorBg": "#fbe7ef",
+		"colorBrand": "#2fcbe7",
+		"colorPrimary": "#5B423F",
+		"colorSecondary": "#8b7667",
+		"colorBrandSecondary": "#eec25e",
+		"colorBg": "#d4e8f3",
 		"colorBorder": "#ffffff",
 		"colorCard": "#ffffff99",
 		"colorArticle": "#ffffffcc"
 	},
 	"backgroundColors": [
-		"#f9a8d487",
-		"#c4b5fd",
-		"#fff7fb"
+		"#f7da3987",
+		"#8fdbe9",
+		"#fffef8"
 	],
 	"artImages": [
 		{
 			"id": "cat",
 			"url": "/images/art/cat.png"
+		},
+		{
+			"id": "a46372ff45bc5524",
+			"url": "/images/art/a46372ff45bc5524.jpg"
+		},
+		{
+			"id": "1c7b726fe720679b",
+			"url": "/images/art/1c7b726fe720679b.jpg"
 		}
 	],
-	"currentArtImageId": "cat",
+	"currentArtImageId": "1c7b726fe720679b",
 	"backgroundImages": [
 		{
 			"id": "",
