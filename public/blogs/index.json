@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "hello-world",
+    "title": "你好，EliaukのBlog",
+    "tags": [
+      "日常"
+    ],
+    "date": "2026-12-10T05:00",
+    "summary": "第一篇文章，博客开张啦",
+    "hidden": false,
+    "category": "日常",
+    "cover": ""
+  }
+]
