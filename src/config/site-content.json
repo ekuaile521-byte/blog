@@ -55,6 +55,13 @@
 			"value": "e.kuaile521@gmail.com",
 			"label": "",
 			"order": 1
+		},
+		{
+			"id": "juejin",
+			"type": "juejin",
+			"value": "https://juejin.cn/user/700809114032169",
+			"label": "掘金",
+			"order": 3
 		}
 	],
 	"clockShowSeconds": false,
