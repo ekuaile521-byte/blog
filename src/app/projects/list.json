@@ -3,7 +3,7 @@
 		"name": "Moon Chess 月亮棋",
 		"year": 2026,
 		"description": "网页端 3x3 回合制策略棋类游戏",
-		"image": "/favicon.png",
+		"image": "/images/projects/moon-chess.jpg",
 		"url": "https://ekuaile521-byte.github.io/moon-chess/",
 		"tags": [
 			"游戏",
@@ -14,7 +14,7 @@
 		"name": "电机控制",
 		"year": 2026,
 		"description": "电工课的电机控制网页演示",
-		"image": "/favicon.png",
+		"image": "/images/projects/motor-control.jpg",
 		"url": "https://ekuaile521-byte.github.io/diangong-motor-control/",
 		"tags": [
 			"HTML",
@@ -25,7 +25,7 @@
 		"name": "粉色圣诞树",
 		"year": 2026,
 		"description": "从 Python 小程序移植来的圣诞树动画",
-		"image": "/favicon.png",
+		"image": "/images/projects/christmas-tree.jpg",
 		"url": "https://ekuaile521-byte.github.io/",
 		"tags": [
 			"Canvas",
