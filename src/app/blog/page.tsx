@@ -8,7 +8,6 @@ import { toast } from 'sonner'
 import { Check } from 'lucide-react'
 import { INIT_DELAY } from '@/consts'
 import ShortLineSVG from '@/svgs/short-line.svg'
-import JuejinSVG from '@/svgs/juejin.svg'
 import { useBlogIndex, type BlogIndexItem } from '@/hooks/use-blog-index'
 import { useCategories } from '@/hooks/use-categories'
 import { useReadArticles } from '@/hooks/use-read-articles'
@@ -218,16 +217,6 @@ export default function BlogPage() {
 					)
 				})}
 
-				{items.length > 0 && (
-					<a
-						href='https://juejin.cn/user/2427311675422382/posts'
-						target='_blank'
-						rel='noreferrer'
-						className='card text-secondary hover:text-brand static inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs transition-colors'>
-						<JuejinSVG className='h-4 w-4' />
-						更多
-					</a>
-				)}
 
 				{!loading && items.length === 0 &&<div className='text-secondary py-6 text-center text-sm'>暂无文章</div>}
 				{loading && <div className='text-secondary py-6 text-center text-sm'>加载中...</div>}
